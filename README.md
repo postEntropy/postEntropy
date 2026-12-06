@@ -12,44 +12,44 @@
 <!--START_SECTION:waka-->
 **🐱 My GitHub Data**
 
-> 📦 67.3 kB used in GitHub's Storage
+> 📦 58.8 kB used in GitHub's Storage
 > 🏆 Public repos: 13
 > 🚫 Not open to hire
 
 I'm 🐤 Daytime person
 
 ```text
-🌞 Morning           7 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░  0.39%
-🌆 Daytime         697 commits   ██████████░░░░░░░░░░░░░░░  39.27%
-🌃 Evening         602 commits   ████████░░░░░░░░░░░░░░░░░  33.92%
-🌙 Night           469 commits   ███████░░░░░░░░░░░░░░░░░░  26.42%
+🌞 Morning           8 commits   ░░░░░░░░░░░░░░░░░░░░░░░░░  0.43%
+🌆 Daytime         744 commits   ██████████░░░░░░░░░░░░░░░  39.76%
+🌃 Evening         618 commits   ████████░░░░░░░░░░░░░░░░░  33.03%
+🌙 Night           501 commits   ███████░░░░░░░░░░░░░░░░░░  26.78%
 ```
 
 📅 I'm Most Productive on **Friday**
 
 ```text
-Monday         243 commits   ███░░░░░░░░░░░░░░░░░░░░░░  13.69%
-Tuesday        298 commits   ████░░░░░░░░░░░░░░░░░░░░░  16.79%
-Wednesday      231 commits   ███░░░░░░░░░░░░░░░░░░░░░░  13.01%
-Thursday       214 commits   ███░░░░░░░░░░░░░░░░░░░░░░  12.06%
-Friday         303 commits   ████░░░░░░░░░░░░░░░░░░░░░  17.07%
-Saturday       198 commits   ███░░░░░░░░░░░░░░░░░░░░░░  11.15%
-Sunday         288 commits   ████░░░░░░░░░░░░░░░░░░░░░  16.23%
+Monday         259 commits   ███░░░░░░░░░░░░░░░░░░░░░░  13.84%
+Tuesday        307 commits   ████░░░░░░░░░░░░░░░░░░░░░  16.41%
+Wednesday      246 commits   ███░░░░░░░░░░░░░░░░░░░░░░  13.15%
+Thursday       231 commits   ███░░░░░░░░░░░░░░░░░░░░░░  12.35%
+Friday         312 commits   ████░░░░░░░░░░░░░░░░░░░░░  16.68%
+Saturday       225 commits   ███░░░░░░░░░░░░░░░░░░░░░░  12.03%
+Sunday         291 commits   ████░░░░░░░░░░░░░░░░░░░░░  15.55%
 ```
 
 **I Mostly Code in**
 
 ```text
-TypeScript                     ███████████░░░░░░░░░░░░░░  44.4%
-JavaScript                     █████░░░░░░░░░░░░░░░░░░░░  18.9%
-Python                         ███░░░░░░░░░░░░░░░░░░░░░░  14.0%
-Swift                          ███░░░░░░░░░░░░░░░░░░░░░░  11.2%
-HTML                           █░░░░░░░░░░░░░░░░░░░░░░░░  4.2%
+TypeScript                     ███████████░░░░░░░░░░░░░░  43.8%
+JavaScript                     █████░░░░░░░░░░░░░░░░░░░░  18.7%
+Python                         ████░░░░░░░░░░░░░░░░░░░░░  14.8%
+Swift                          ███░░░░░░░░░░░░░░░░░░░░░░  11.3%
+HTML                           █░░░░░░░░░░░░░░░░░░░░░░░░  4.1%
 CSS                            █░░░░░░░░░░░░░░░░░░░░░░░░  3.8%
 Java                           █░░░░░░░░░░░░░░░░░░░░░░░░  2.4%
 ```
 
-_Last Updated on 29/11/2026 07:51:36 UTC_
+_Last Updated on 06/12/2026 08:00:01 UTC_
 <!--END_SECTION:waka-->
 
 ---
