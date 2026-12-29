@@ -1,21 +1,4 @@
-<div align="center">
-  <h1>Olá, eu sou o Leonardo (postEntropy) 👋</h1>
-</div>
-
-## 🚀 Sobre mim
-- 🔭 Desenvolvendo e aprendendo continuamente...
-
----
-
-## 📊 Dev Metrics
-
 <!--START_SECTION:waka-->
-**🐱 My GitHub Data**
-
-> 📦 91.1 kB used in GitHub's Storage
-> 🏆 Public repos: 13
-> 🚫 Not open to hire
-
 I'm 🐤 Daytime person
 
 ```text
